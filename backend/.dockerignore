@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+.env
+.localdb
+uploads/*
+!uploads/snapshots
+.git
+.gitignore
+README.md

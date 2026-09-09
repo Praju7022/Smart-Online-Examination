@@ -39,7 +39,21 @@ live attempts, and review results.
 
 ---
 
-## 🚀 Quick Start (local)
+## 🐳 Quick Start with Docker (Recommended)
+
+Run the entire full-stack system (Frontend + Backend + MongoDB) with a single command:
+
+```bash
+docker compose up --build
+```
+
+- **Frontend**: [http://localhost:3000](http://localhost:3000) or [http://localhost:5173](http://localhost:5173)
+- **Backend API**: [http://localhost:5000](http://localhost:5000)
+- Detailed guide: [DOCKER.md](DOCKER.md)
+
+---
+
+## 🚀 Quick Start (local manual)
 
 **Prerequisites:** Node.js ≥ 18.
 
